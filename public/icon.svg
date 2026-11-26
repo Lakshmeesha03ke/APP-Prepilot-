@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="50%" stop-color="#1e1b4b" />
+      <stop offset="100%" stop-color="#0284c7" />
+    </linearGradient>
+    <linearGradient id="capGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#818cf8" />
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="12" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <!-- Background with rounded squircle safe zone -->
+  <rect width="512" height="512" rx="112" fill="url(#bgGrad)" />
+  
+  <!-- Subtle tech grid circles -->
+  <circle cx="256" cy="256" r="180" fill="none" stroke="#38bdf8" stroke-width="2" stroke-opacity="0.2" stroke-dasharray="8 8" />
+  <circle cx="256" cy="256" r="130" fill="none" stroke="#818cf8" stroke-width="2" stroke-opacity="0.3" />
+
+  <!-- Graduation Cap & Pilot Wings Symbol -->
+  <g transform="translate(256, 230) scale(1.15)">
+    <!-- Pilot Wings Accent -->
+    <path d="M -140,25 C -90,-10 -40,10 0,25 C 40,10 90,-10 140,25 C 90,40 50,32 0,42 C -50,32 -90,40 -140,25 Z" fill="#38bdf8" fill-opacity="0.25" />
+    
+    <!-- Mortarboard Diamond -->
+    <polygon points="0,-75 125,-20 0,35 -125,-20" fill="url(#capGrad)" filter="url(#glow)" />
+    
+    <!-- Cap Under Skullcap -->
+    <path d="M -70,2 C -70,42 70,42 70,2 L 65,35 C 65,65 -65,65 -65,35 Z" fill="#0284c7" />
+    
+    <!-- Tassel -->
+    <path d="M 0,-20 Q 75,-15 88,40" fill="none" stroke="#fcd34d" stroke-width="6" stroke-linecap="round" />
+    <circle cx="88" cy="45" r="7" fill="#fbbf24" />
+    <path d="M 88,48 L 88,75" stroke="#f59e0b" stroke-width="5" stroke-linecap="round" />
+    
+    <!-- Center Peak Star -->
+    <polygon points="0,-25 4,-15 14,-15 6,-9 9,1 0,-5 -9,1 -6,-9 -14,-15 -4,-15" fill="#ffffff" />
+  </g>
+
+  <!-- PrePilot Wordmark bottom badge -->
+  <g transform="translate(256, 420)">
+    <rect x="-85" y="-18" width="170" height="36" rx="18" fill="#0f172a" fill-opacity="0.8" stroke="#38bdf8" stroke-width="1.5" />
+    <text x="0" y="6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-weight="800" font-size="16" fill="#38bdf8" text-anchor="middle" letter-spacing="1.5">PREPILOT</text>
+  </g>
+</svg>
